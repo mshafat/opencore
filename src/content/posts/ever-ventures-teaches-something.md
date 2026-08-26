@@ -36,7 +36,7 @@ I never know what's markdown. But when I joined my first ever inner circle with 
 
 I also started blogging with the guidance of first Mr. Ikels and then another guy named Josfolk. Mr. Ikels taught review writing and Josfolk taught content partnership. Based on both knowhow I managed to convince a pro SEO to give free access to his SEO course (which costs $150. This also taught me strategies and system of SEO.
 
-## 6. PARA Method
+## 7. PARA Method
 
 This year I started my journey into Linux (restarted actually) and already I got something worthy to mention. It is a system of organizing digital notes and files -- PARA stands for Projects, Areas, Resources snd Archives. I have just started using the method and already feeling it has some merits over my existing practice. 
 
