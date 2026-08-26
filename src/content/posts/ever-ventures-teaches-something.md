@@ -11,7 +11,7 @@ tags:
 ---
 I started side huslting in Covid era (2020) while I started doing home office for a few months and had some time left for doing something intereting and making money. I started with being a management contributor at 12manage. I did it for next 1 and half years. Then started affiliate marketing in May 2022. This year I started learning Linux.  All these ventures taught me a lot of skills that I can still use today. Today I want to remember some of them.
 
-## 1. A few key management principles and way of doing things:
+## 1. A few key management principles and way of doing things
 
 I think in my 1.5 years being management contribution, I wrote almost 25 articles in management topics. I had to study before writing. I learned a few key management principles and way of doing things that I never learned in my undergrad and grad schools. Here are some of them that I can remember: 
 Universal compensable factors, ICE matrix. Job design, Pay structure, Organizational justice. 
